@@ -1,0 +1,1 @@
+IEEETalks es un proyecto open source que tiene el objetivo que ser un sistema único para la publicación de Eventos, Conferencias, Congresos, etc. promovidos por miembros de IEEE ya sean estudiantes y/o graduados.
