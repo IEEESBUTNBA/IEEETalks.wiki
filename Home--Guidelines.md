@@ -19,7 +19,7 @@
 
 ---------------------------------
 
-**About the tecnologies**
+**About the tecnologies:**
 
 1. Back-end: .net C#
 
@@ -29,7 +29,7 @@
 
 4. Database: NoSQL MongoDb
 
-**About the architecture**
+**About the architecture:**
 
 1. DDD - Domain Driven Design ([Info](https://en.wikipedia.org/wiki/Domain-driven_design))
 
