@@ -19,7 +19,7 @@
 
 ---------------------------------
 
-**About the tecnologies:**
+**About the technologies:**
 
 1. Back-end: .net C#
 
