@@ -23,7 +23,7 @@
 
 1. Back-end: .net C#
 
-2. API rest: asp.net mvc 4 (Possibility of migrating to .net core 1)
+2. API rest: asp.net mvc 4 (Possibility of migratting to .net core 1)
 
 3. Front-end: AngularJS 2 (typescript)
 
